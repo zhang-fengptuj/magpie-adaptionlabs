@@ -75,7 +75,6 @@ export default async function AdaptionLabsPlugin() {
     },
     auth: {
       provider: PROVIDER,
-      icon: "https://adaptionlabs.ai/favicon.ico",
       keysUrl: INVITE,
       methods: [{
         type: "api",

@@ -1,6 +1,6 @@
 {
   "name": "magpie-adaptionlabs",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Adaption Labs provider for Magpie with per-account model discovery",
   "type": "module",
   "main": "./index.mjs",
@@ -23,7 +23,7 @@
   },
   "magpie": {
     "name": "Adaption Labs",
-    "icon": "https://adaptionlabs.ai/favicon.ico"
+    "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAICSURBVHgB7VW9TsJQFD4Y5jpqDBgXjQHjXNQJTUEnNYDO4gOAD8DfpAaFSR2EWYENY2g3XOhspBvECE/AyII9l7RpC5dQRHHol5zQ23sP5+t3fq6t2+32YIaYgxnDImAR+BUCYq0Gp6ETWHEuw4F/H9qtFvWsjdaG+VwOBF6A9E0aHE4ntNttSCWS4HK7IBKN6s5ogeeMAVmPB54Kz2CKALJHYLDIRRTyjzlIJZPk3Wfri/zubG2P/DotFB8j7DQHDCxJEgSCAbLm/D4QBAE4jlPPxOIxWYW8zm+YAi63mxaGrsBPUCoWCTGpXifyK2n8MwJmMPM2tMOE6HQ6UCoUyTPn4wYkxlYUayLpGs7no/4PNQUYAHM47L0oiiQ4PiMcDge88hVgGIass5kMZG8zqk8sEYezcBhMETDTYiRIXA5y3g+y6d5QySGQ2Hv9Y6jf1GqAmWdgElBrACcXTYFSsURaTQGmgGVZdY0zRBlaCJr8iInbEAeOUOHJcyAUVPOvQOB5uYYkeQ6wZBZMncC08H+vY5R41JWKNyFWOxq2nRlfHTAFw2zP6+0tLSyqdnx4pO69lMu6PbS3anUsX6NRFcAC0gInG22vvy+O5WsElYCxcrVXKla2EThyx/EdAE2aZrMpS7mrSthsNHT715dXvfXVNWIPd/emfLVmtaFFwCLwDXpSoNZokcc4AAAAAElFTkSuQmCC"
   },
   "repository": {
     "type": "git",
