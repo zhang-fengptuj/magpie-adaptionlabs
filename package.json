@@ -1,0 +1,24 @@
+{
+  "name": "magpie-adaptionlabs",
+  "version": "0.1.0",
+  "description": "Adaption Labs provider for Magpie with optional referral signup and per-account model discovery",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs"
+  ],
+  "keywords": [
+    "magpie",
+    "opencode-plugin",
+    "adaptionlabs",
+    "adaption",
+    "provider"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
