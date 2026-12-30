@@ -1,7 +1,7 @@
 {
   "name": "magpie-adaptionlabs",
-  "version": "0.1.0",
-  "description": "Adaption Labs provider for Magpie with optional referral signup and per-account model discovery",
+  "version": "0.1.1",
+  "description": "Adaption Labs provider for Magpie with per-account model discovery",
   "type": "module",
   "main": "./index.mjs",
   "exports": "./index.mjs",
@@ -20,5 +20,13 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "magpie": {
+    "name": "Adaption Labs",
+    "icon": "https://adaptionlabs.ai/favicon.ico"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhang-fengptuj/magpie-adaptionlabs.git"
   }
 }
